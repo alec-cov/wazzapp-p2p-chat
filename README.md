@@ -1,4 +1,8 @@
-# 💬 WazzApp --- P2P Chat + Group Relay (Python)
+# 💬 WazzApp — Distributed P2P Messaging System (Python)
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![Sockets](https://img.shields.io/badge/Networking-TCP%2FUDP-green)
+![Architecture](https://img.shields.io/badge/Pattern-Distributed%20System-purple)
 
 Desktop chat application built with **Python + Tkinter**, featuring
 peer-to-peer messaging, group relay, LAN discovery via multicast, and
@@ -46,6 +50,14 @@ concurrency handling, and basic cryptographic integrity mechanisms.
 ---
 
 ## 🧠 Architecture Overview
+
+## Networking Model
+
+- Centralized registry server (TCP)
+- Peer-to-peer direct messaging (TCP sockets)
+- Group relay handled server-side
+- Multicast UDP for LAN discovery
+- Thread-based concurrency for simultaneous message handling
 
 ### Server (`server.py`)
 
